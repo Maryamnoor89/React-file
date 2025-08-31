@@ -1,0 +1,28 @@
+.hero-container {
+  background-color: lightblue;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  height: 50px;
+  width: 800px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  margin-top: 10%;
+  margin-left: 17%;
+  border: 1px solid black;
+
+}
+#btn_one{
+  background-color: black;
+  color: white;
+  margin-top: 50px ;
+  border: 1px solid white;
+  position: absolute;
+  transform: translateY(-100px);
+}
+#btn_one:hover{
+  border: 1px solid blueviolet;
+}
